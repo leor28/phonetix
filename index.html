@@ -954,7 +954,7 @@
       state.lowerLipY = clamp(s0.lowerLipY + dy / 0.7, -38, 18);
       state.lipRound = clamp(s0.lipRound - dx / 0.65, -15, 20);
     } else if (dragCtx.name === "jaw") {
-      state.jaw = clamp(s0.jaw + dy / 0.65, -12, 28);
+      state.jaw = clamp(s0.jaw + dy / 0.65, -20, 28);
     } else if (dragCtx.name === "velum") {
       state.velumOpen = p.y > 224 || p.x < 390;
     } else if (dragCtx.name === "frontLip") {
